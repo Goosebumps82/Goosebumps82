@@ -1,0 +1,34 @@
+{
+  "username": "Biswa823",
+  "name": "Biswamber Jena",
+  "accent": "#d7ff3c",
+  "roles": ["Android development", "React + TypeScript"],
+  "chips": ["@Biswa823", "StepFlux"],
+  "headlines": [
+    "Building StepFlux, a GPS walking and rewards app.",
+    "React + TypeScript telemetry with SVG and Canvas.",
+    "Turning activity data into interactive visuals."
+  ],
+  "about": "I build StepFlux, an Android walking and rewards app backed by Firebase, and a React + TypeScript telemetry studio. My public repositories use Java, JavaScript, HTML, SVG, and Canvas to visualize activity.",
+  "now": "exploring mobile development and activity telemetry.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "github.com/Biswa823", "url": "https://github.com/Biswa823"},
+    {"kind": "website", "label": "Portfolio", "handle": "add your portfolio URL", "url": "#add-portfolio"}
+  ],
+  "work_subtitle": "from GPS tracking to telemetry visuals",
+  "projects": [
+    {
+      "repo": "StepFlux-Telemetry-UI",
+      "description": "A React + TypeScript telemetry dashboard with SVG gauges and 1080×1080 Canvas exports.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "StepFlux",
+      "description": "An Android walking and rewards app with GPS routes, step tracking, and Firebase cloud sync.",
+      "language": "Java / HTML",
+      "language_color": "#b07219"
+    }
+  ],
+  "tools": ["java", "js", "react", "firebase", "androidstudio", "ts", "tailwind", "html"]
+}
