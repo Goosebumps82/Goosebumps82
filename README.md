@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Biswamber Jena. Android development / React + TypeScript.">
+  <img src="assets/hero.svg" width="100%" alt="Crazy-Goosebumps. Android development / React + TypeScript.">
 </p>
 
 <p align="center">
