@@ -72,6 +72,7 @@ def fetch(login, token):
     peak = max(days, key=lambda d: d["contributionCount"])
     return {
         "name": user["name"] or user["login"],
+        "login": user["login"],
         "weeks": weeks,
         "total": cc["contributionCalendar"]["totalContributions"],
         "commits": cc["totalCommitContributions"],
@@ -117,6 +118,7 @@ def appear(inner, begin, dy=14):
 def render(d):
     W, H = 1200, 720
     weeks = d["weeks"]
+    login = d.get("login", "GitHub")
     n = len(weeks)
     wx, wy, dx, dy = 11.2, 6.5, -11.2, 6.5  # one week step, one weekday step (isometric)
     ox, oy, HMAX = 236, 238, 118
@@ -124,7 +126,7 @@ def render(d):
     cells = [(c, day["weekday"], day["contributionCount"], day["date"]) for c, w in enumerate(weeks) for day in w["contributionDays"]]
     cells.sort(key=lambda e: (e[0] + e[1], e[0]))
 
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Biswa823 contribution city for the last 12 months">',
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{login} contribution city for the last 12 months">',
          '<defs><radialGradient id="sky" cx="35%" cy="25%" r="95%"><stop offset="0" stop-color="#1a1f48"/><stop offset=".55" stop-color="#0a0b1f"/><stop offset="1" stop-color="#03030a"/></radialGradient>'
          '<linearGradient id="shoot" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>'
          f'<radialGradient id="halo"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".55"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>'
