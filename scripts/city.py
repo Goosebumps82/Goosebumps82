@@ -2,7 +2,7 @@
 with stars, forks, repos, top languages, commits, PRs and streaks. Real data from the GitHub
 GraphQL API. Standard library only.
 
-Usage: GITHUB_TOKEN=... python3 scripts/city.py <github-user> <output.svg> [--accent "#d7ff3c"]
+Usage: GITHUB_TOKEN=... python3 scripts/city.py <github-user> <output.svg> [--accent "#fa5258"]
 """
 import datetime as dt
 import json
@@ -11,7 +11,7 @@ import os
 import sys
 import urllib.request
 
-ACCENT = "#d7ff3c"  # set with --accent
+ACCENT = "#fa5258"  # set with --accent
 
 QUERY = """
 query($login: String!, $after: String) {

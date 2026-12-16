@@ -3,7 +3,7 @@ Every day with contributions stays as it is. The fish swims only through the emp
 a small food dot in each one, then the food comes back and it loops.
 Real data from the GitHub GraphQL API. Standard library only.
 
-Usage: GITHUB_TOKEN=... python3 scripts/fish.py <github-user> <output.svg> [--accent "#d7ff3c"]
+Usage: GITHUB_TOKEN=... python3 scripts/fish.py <github-user> <output.svg> [--accent "#fa5258"]
 """
 import math
 import os
@@ -16,7 +16,7 @@ P, S = 15, 12            # cell pitch, cell size
 GX, GY = 34, 62          # grid origin inside the panel
 SPEED = 58.0             # px per second: an unhurried swim with room for the feeding animation
 SCALE = 1.35             # fish size
-ACCENT = "#d7ff3c"  # set with --accent
+ACCENT = "#fa5258"  # set with --accent
 
 
 def palette(accent):
@@ -172,7 +172,10 @@ def render(weeks, total):
         x, y = GX + c * P, GY + r * P
         title = f'<title>{dates[(c, r)]}: {cnt} contribution{"s" if cnt != 1 else ""}</title>'
         if cnt:
-            o.append(f'<rect x="{x}" y="{y}" width="{S}" height="{S}" rx="2.5" fill="{CELLS[level(cnt)]}" stroke="#d4eeff" stroke-opacity=".18" stroke-width=".55">{title}</rect>')
+            # Contribution days sit up like little blocks; the fish's empty-day route stays flat.
+            o.append(f'<g>{title}<rect x="{x+1}" y="{y+2}" width="{S}" height="{S}" rx="2.5" fill="#030a18" stroke="#030a18"/>'
+                     f'<rect x="{x}" y="{y}" width="{S}" height="{S}" rx="2.5" fill="{CELLS[level(cnt)]}" stroke="#d4eeff" stroke-opacity=".24" stroke-width=".65"/>'
+                     f'<path d="M{x+2} {y+1} H{x+S-2}" stroke="#ffffff" stroke-opacity=".23" stroke-width=".6"/></g>')
         else:
             o.append(f'<rect x="{x}" y="{y}" width="{S}" height="{S}" rx="2.5" fill="#ffffff" fill-opacity=".05" stroke="#a6dfff" stroke-opacity=".09" stroke-width=".45">{title}</rect>')
     for (c, r), k in eaten.items():  # food dots in the empty days

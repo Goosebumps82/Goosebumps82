@@ -1,7 +1,7 @@
 {
   "username": "Goosebumps82",
   "name": "Crazy-Goosebumps",
-  "accent": "#d7ff3c",
+  "accent": "#fa5258",
   "roles": ["Android development", "React + TypeScript"],
   "chips": ["@Goosebumps82", "StepFlux"],
   "headlines": [
@@ -12,8 +12,7 @@
   "about": "I build StepFlux, an Android walking and rewards app backed by Firebase, and a React + TypeScript telemetry studio. My public repositories use Java, JavaScript, HTML, SVG, and Canvas to visualize activity.",
   "now": "exploring mobile development and activity telemetry.",
   "links": [
-    {"kind": "github", "label": "GitHub", "handle": "github.com/Goosebumps82", "url": "https://github.com/Goosebumps82"},
-    {"kind": "website", "label": "Portfolio", "handle": "add your portfolio URL", "url": "#add-portfolio"}
+    {"kind": "github", "label": "GitHub", "handle": "github.com/Goosebumps82", "url": "https://github.com/Goosebumps82"}
   ],
   "work_subtitle": "from GPS tracking to telemetry visuals",
   "projects": [

@@ -1,33 +1,57 @@
 <p align="center">
-  <img src="assets/hero-goosebumps82.svg" width="100%" alt="Crazy-Goosebumps. Android development / React + TypeScript.">
+  <img src="https://avatars.githubusercontent.com/u/170994189?v=4" width="112" height="112" alt="Goosebumps82 profile avatar">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Building StepFlux, a GPS walking and rewards app. React + TypeScript telemetry with SVG and Canvas. Turning activity data into interactive visuals. I build StepFlux, an Android walking and rewards app backed by Firebase, and a React + TypeScript telemetry studio. My public repositories use Java, JavaScript, HTML, SVG, and Canvas to visualize activity. Right now: exploring mobile development and activity telemetry.">
+  <img src="assets/header-pixels.svg" width="100%" alt="Crazy-Goosebumps · Goosebumps82 · Android development and React + TypeScript">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Goosebumps82"><img src="assets/github-link-goosebumps82.svg" width="48%" alt="GitHub github.com/Goosebumps82"></a>
-  <a href="#add-portfolio"><img src="assets/link-2.svg" width="48%" alt="Portfolio add your portfolio URL"></a>
+  <img src="assets/about-log.svg" width="100%" alt="About: building StepFlux, an Android walking and rewards app backed by Firebase, and a React + TypeScript telemetry studio.">
 </p>
 
 <p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+  <img src="assets/tool-tiles.svg" width="100%" alt="Technology tiles: Java, JavaScript, React, Firebase, Android, TypeScript and HTML.">
+</p>
+
+## `~/year-in-code`
+
+<p align="center">
+  <img src="profile/stats.svg" width="100%" alt="Real GitHub contribution and repository statistics, refreshed daily.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Goosebumps82/StepFlux-Telemetry-UI"><img src="assets/project-1.svg" width="49%" alt="StepFlux-Telemetry-UI: A React + TypeScript telemetry dashboard with SVG gauges and 1080×1080 Canvas exports."></a>
-  <a href="https://github.com/Goosebumps82/StepFlux"><img src="assets/project-2.svg" width="49%" alt="StepFlux: An Android walking and rewards app with GPS routes, step tracking, and Firebase cloud sync."></a>
+  <img src="profile/language-grid.svg" width="100%" alt="A 10 by 10 pixel grid showing real language shares across public repositories.">
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, js, react, firebase, androidstudio, ts, tailwind, html">
+  <img src="profile/yearly-pulse.svg" width="100%" alt="A year of real contribution days and best contribution streak.">
 </p>
 
-<p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="Goosebumps82's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
-</p>
+## `~/contribution-city`
 
 <p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Goosebumps82's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+  <img src="profile/city-3d.svg" width="100%" alt="Animated 3D contribution city built from real daily GitHub activity.">
 </p>
+
+## `~/empty-days-aquarium`
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="An animated fish eats only empty contribution days; days with activity stay untouched.">
+</p>
+
+## `~/projects`
+
+<p align="center">
+  <img src="assets/project-tiles.svg" width="100%" alt="Featured repositories: StepFlux-Telemetry-UI and StepFlux.">
+</p>
+<p align="center"><a href="https://github.com/Goosebumps82/StepFlux-Telemetry-UI">Open StepFlux-Telemetry-UI ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Goosebumps82/StepFlux">Open StepFlux ↗</a></p>
+
+## `~/find-me`
+
+<p align="center">
+  <a href="https://github.com/Goosebumps82"><img src="assets/github-tile.svg" width="49%" alt="GitHub · Goosebumps82"></a>
+  <img src="assets/portfolio-tile.svg" width="49%" alt="Portfolio URL not provided yet">
+</p>
+
+<p align="center"><sub>Updated daily from GitHub public profile data.</sub></p>
