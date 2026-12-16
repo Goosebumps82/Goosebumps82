@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Crazy-Goosebumps. Android development / React + TypeScript.">
+  <img src="assets/hero-goosebumps82.svg" width="100%" alt="Crazy-Goosebumps. Android development / React + TypeScript.">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Goosebumps82"><img src="assets/link-1.svg" width="48%" alt="GitHub github.com/Goosebumps82"></a>
+  <a href="https://github.com/Goosebumps82"><img src="assets/github-link-goosebumps82.svg" width="48%" alt="GitHub github.com/Goosebumps82"></a>
   <a href="#add-portfolio"><img src="assets/link-2.svg" width="48%" alt="Portfolio add your portfolio URL"></a>
 </p>
 
